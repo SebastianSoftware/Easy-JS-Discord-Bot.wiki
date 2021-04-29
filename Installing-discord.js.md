@@ -15,3 +15,5 @@ so lets continue...
 4) do this other command: npm install discord.js and wait until finished
 
 You got this!
+
+REMEMBER: you need to install node.js first
